@@ -1,0 +1,24 @@
+{
+  "name": "api-biblioteca-http",
+  "version": "1.0.0",
+  "description": "API HTTP en memoria para gestionar libros",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "check": "npm run typecheck && npm run build"
+  },
+  "author": "Nelson Esteban Moreno López",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
